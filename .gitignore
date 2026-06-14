@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+.idea/
+idea/
+
+temp/
+tmp/
+
+__pycache__/
+*.py[cod]
+
+*.csv
+*.xlsx
