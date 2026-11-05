@@ -1,0 +1,10 @@
+torch
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
+requests
+pytest
+# opcjonalnie, tylko dla sentymentu (BuildSentiment.py):
+# transformers

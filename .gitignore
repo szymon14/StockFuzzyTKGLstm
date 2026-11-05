@@ -12,3 +12,8 @@ __pycache__/
 
 *.csv
 *.xlsx
+cache/
+output/
+checkpoints/
+*.pt
+.pytest_cache/
